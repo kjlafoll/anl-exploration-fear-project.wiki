@@ -1,6 +1,6 @@
 Home
 > About
-2. First Steps
+> First Steps
 * blah
 * blah
 3. Preset Designs
