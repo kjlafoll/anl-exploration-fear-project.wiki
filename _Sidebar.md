@@ -1,8 +1,5 @@
 Home
-> About
-
-> First Steps
-
-> Preset Designs
-
+> About<br/>
+> First Steps<br/>
+> Preset Designs<br/>
 > Custom Designs
