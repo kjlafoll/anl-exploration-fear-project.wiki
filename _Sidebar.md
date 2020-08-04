@@ -1,3 +1,5 @@
-Introduction
-> hey<br/>
-> yey
+Home
+> About
+> First Steps
+> Preset Designs
+> Custom Designs
