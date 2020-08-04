@@ -1,7 +1,7 @@
-Home
-* About
-* First Steps
+**[Home](https://github.com/kjlafoll/anl-exploration-fear-project/wiki)**
+* **[About](https://github.com/kjlafoll/anl-exploration-fear-project/wiki/About)**
+* **[First Steps](https://github.com/kjlafoll/anl-exploration-fear-project/wiki/First-Steps)**
   * blah
   * blah
-* Preset Designs
-* Custom Designs
+* **[Preset Designs](https://github.com/kjlafoll/anl-exploration-fear-project/wiki/Preset-Designs)**
+* **[Custom Designs](https://github.com/kjlafoll/anl-exploration-fear-project/wiki/Custom-Designs)**
