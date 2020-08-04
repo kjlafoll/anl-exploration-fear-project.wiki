@@ -1,7 +1,7 @@
 Home
-> About<br/>
-> First Steps<br/>
-> Preset Designs<br/>
-> Custom Designs<br/>
-> > blah<br/>
-> > blah
+* About
+* First Steps
+* Preset Designs
+* Custom Designs
+  * blah
+  * blah
