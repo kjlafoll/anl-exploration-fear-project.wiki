@@ -26,4 +26,4 @@ The next step is to create an isolated virtual environment. We'll name it "psych
 (psychopy) $
 ```
 
-And that's it! You will need some additional python modules installed that the base Anaconda python distribution does not include, but FCond will take care of that at startup. All of these will be installed to your "psychopy" virtualenv.
+And that's it! You will need some additional python modules installed that the base Anaconda python distribution does not include, but FCond will take care of that at startup. All of these will be installed to your "psychopy" virtualenv. Next, let's download the contents of the FCond repository.
