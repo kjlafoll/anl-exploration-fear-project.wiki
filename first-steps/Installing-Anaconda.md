@@ -5,10 +5,17 @@ After Anaconda is installed, it creates a number of programs in the Start menu, 
 
 ## Installing Anaconda on macOS
 On macOS, we recommend installing Anaconda python via Homebrew.
-`brew cask install anaconda`
+
+```
+brew cask install anaconda
+```
+
 This will likely install Anaconda system-wide in "/usr/local/anaconda3/". To use it, open up the terminal and activate it with:
-`source /usr/local/anaconda3/bin/activate
-(root) $`
+
+```
+source /usr/local/anaconda3/bin/activate
+(root) $
+```
 
 ## Create a virtualenv named "psychopy"
 The next step is to create an isolated virtual environment. We'll name it "psychopy", as we'll be running FCond via the PsychoPy stimulus presentation library. Run the following commands to create and activate this environment:
