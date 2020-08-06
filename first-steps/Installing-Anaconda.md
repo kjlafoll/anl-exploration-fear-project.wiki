@@ -12,8 +12,11 @@ This will likely install Anaconda system-wide in "/usr/local/anaconda3/". To use
 
 ## Create a virtualenv named "psychopy"
 The next step is to create an isolated virtual environment. We'll name it "psychopy", as we'll be running FCond via the PsychoPy stimulus presentation library. Run the following commands to create and activate this environment:
-`(root) $ conda create -n psychopy python=3
+
+```
+(root) $ conda create -n psychopy python=3
 (root) $ source activate psychopy
-(psychopy) $`
+(psychopy) $
+```
 
 And that's it! You will need some additional python modules installed that the base Anaconda python distribution does not include, but FCond will take care of that at startup. All of these will be installed to your "psychopy" virtualenv.
