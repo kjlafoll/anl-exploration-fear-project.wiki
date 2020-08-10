@@ -3,5 +3,3 @@
 * **[First Steps](https://github.com/kjlafoll/anl-exploration-fear-project/wiki/First-Steps)**
 * **[Preset Designs](https://github.com/kjlafoll/anl-exploration-fear-project/wiki/Preset-Designs)**
 * **[Custom Designs](https://github.com/kjlafoll/anl-exploration-fear-project/wiki/Custom-Designs)**
-  * blah
-  * blah

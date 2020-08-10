@@ -12,4 +12,4 @@ After you've changed your working directory to the location of the CONDExp.py sc
 python CONDExp.py
 ```
 
-And that's it! Python may take some time to load, specifically the psychopy and pygame modules. Wait a minute and the the FCond GUI will soon appear. Congratulations, you've succesfully started FCond! See Preset-Designs to learn more about FCond's GUI and how to navigate the available presets.
+And that's it! Python may take some time to load, specifically the psychopy and pygame modules. Wait a minute and the FCond GUI will soon appear. Congratulations, you've succesfully started FCond! See Preset-Designs to learn more about FCond's GUI and how to navigate the available presets.
