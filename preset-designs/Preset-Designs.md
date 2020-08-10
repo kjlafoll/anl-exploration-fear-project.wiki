@@ -16,22 +16,22 @@ The Trials preset refers to the total number of conditioning trials. Options inc
 
 The Design preset refers to the temporal relationship between CS and US. Specifically, it refers to the inter-stimulus interval between CS onset and US onset. A 'Delay' design has the US onset occur after the CS onset, after which both stimuli will remain on screen together until they coterminate. An inter-trial interval (ITI) separates trials. By default, delay designs are generated from the following timing dictionary:
 
-  CS_MIN = 8 seconds
-  CS_MAX = 12 seconds
-  US = 4 seconds
-  ITI_MIN = 5.5 seconds
-  ITI_MAX = 10.5 seconds
+  1. CS_MIN = 8 seconds
+  2. CS_MAX = 12 seconds
+  3. US = 4 seconds
+  4. ITI_MIN = 5.5 seconds
+  5. ITI_MAX = 10.5 seconds
 
 These times are default with the Delay option, but can be modified within the CONDExp.py script (dictionary DELAY_TIMES).
 
 A 'Trace' design has the US onset occur after a period of delay, or trace interval (TI), following the CS offset. By default, trace designs are generated from the following timing dictionary:
 
-  CS = 6 seconds
-  US = 4 seconds
-  TI_MIN = 1 second
-  TI_MAX = 4 seconds
-  ITI_MIN = 3 seconds
-  ITI_MAX = 8 seconds
+  1. CS = 6 seconds
+  2. US = 4 seconds
+  3. TI_MIN = 1 second
+  4. TI_MAX = 4 seconds
+  5. ITI_MIN = 3 seconds
+  6. ITI_MAX = 8 seconds
 
 These times are default with the Delay option, but can be modified within the CONDExp.py script (dictionary TRACE_TIMES).
 
