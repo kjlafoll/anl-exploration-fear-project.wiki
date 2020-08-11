@@ -52,4 +52,4 @@ Lastly, CUSTOM_RUNLISTS is populated by default with a template custom runlist c
 
 Scripts houses the python scripts that are integral to the core functioning of FCond. CONDExp.py includes all the functions for installing essential python modules, drawing psychopy objects, monitoring and recording keypresses, saving data, and iterating through trials.
 
-OK, now that you're familiar with the folder structure, and have curated images for the stimuli, it's time to [start FCond](https://github.com/kjlafoll/anl-exploration-fear-project/Running-FCond).
+OK, now that you're familiar with the folder structure, and have curated images for the stimuli, it's time to [start FCond](https://github.com/kjlafoll/anl-exploration-fear-project/wiki/Running-FCond).

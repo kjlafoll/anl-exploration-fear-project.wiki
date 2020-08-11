@@ -6,4 +6,4 @@ A drop-down menu will appear with the options to clone with HTTPS, open with Git
 
 A ZIP of the FCond repository will be downloaded. Unzip and move the CONDMain folder to a location of your choosing.
 
-That's it, you're now ready to dive into the contents of FCond. [Let's learn to navigate FCond's directories](https://github.com/kjlafoll/anl-exploration-fear-project/Navigating-FCond).
+That's it, you're now ready to dive into the contents of FCond. [Let's learn to navigate FCond's directories](https://github.com/kjlafoll/anl-exploration-fear-project/wiki/Navigating-FCond).
