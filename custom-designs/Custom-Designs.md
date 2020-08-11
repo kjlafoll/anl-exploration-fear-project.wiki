@@ -13,6 +13,6 @@ FCond comes with a template for custom runlists in the custom runlist folder and
   7. reinforced # Whether the positive conditioned stimulus was reinforced (paired with fear associated unconditioned stimulus). Type either True or False
   8. overlap # Whether the conditioned stimulus overlaps in presentation with the unconditioned stimulus, as in a delay design, or doesn't, as in a trace design. Type either True or False
 
-All runlist MUST include the above columns. To include habituation trials, type **'NA - Habituation'** into the cells under columns 'us_duration', 'us_stimulus_name', 'reinforced', and 'overlap'.
+All runlists MUST include the above columns. To include habituation trials, type **'NA - Habituation'** into the cells under columns 'us_duration', 'us_stimulus_name', 'reinforced', and 'overlap'.
 
 It is important to remember that when using the template, be sure to rename your runlist before you starting FCond, as FCond will write a new template to 'runlist_template.csv' on start.

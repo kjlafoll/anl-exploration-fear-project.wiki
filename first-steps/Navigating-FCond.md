@@ -8,7 +8,7 @@ Data_CONDexp is where all your data outputs will be stored. Upon data collection
 
 Where `{ParticipantID}` is your entered ID, `{Time}` is the clock time on your local machine at the time of saving, and `{Append}` is a tag denoting the status of your data. Successfully completed experiments, run without interruption, will not have a tag appended. Aborted experiments are saved with a `QUIT` tag appended. You may also notice that data is saved not at experiment completion, but rather trial-by-trial. This is to ensure that no data, even incomplete data, are lost. Data are saved with a `temp` tag during an experimental run, and their tags are modified upon successful completion or abortion.
 
-Txt files are comma separated, with 14 columns for the manipulated independent and dependent variables. Rows represent experimental trials, and cells contain the values for each variable with respect to their associated trial. The following variables are recorded in the output (descriptions included):
+Txt files are comma separated, with 15 columns for the manipulated independent and dependent variables. Rows represent experimental trials, and cells contain the values for each variable with respect to their associated trial. The following variables are recorded in the output (descriptions included):
 
   1. CS_Duration # Duration of the conditioned stimulus, in seconds
   2. US_Duration # Duration of the unconditioned stimulus, in seconds
@@ -20,10 +20,11 @@ Txt files are comma separated, with 14 columns for the manipulated independent a
   8. Overlap # Whether the conditioned stimulus overlaps in presentation with the unconditioned stimulus, as in a delay design
   9. CS_Onset # The time point (cumulative) in the experiment at which the conditioned stimulus was presented
   10. US_Onset # The time point (cumulative) in the experiment at which the unconditioned stimulus was presented
-  11. US_RT # The participant's reaction time to the unconditioned stimulus
+  11. US_RT # The participant's reaction time to the unconditioned stimulus. Either single value or list of values if multiple responses.
   12. US_Offset # The time point (cumulative) in the experiment at which the unconditioned stimulus was erased
-  13. Trial # The trial number
-  14. ID # The participant ID
+  13. FS_Response_Time # List of response time points (cumulative) during which a false start occured. Too many of these suggests that the participant chose to respond rapidly in lieu of attending to images.
+  14. Trial # The trial number
+  15. ID # The participant ID
 
 ## Resources_CONDExp
 

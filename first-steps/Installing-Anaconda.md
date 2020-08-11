@@ -27,3 +27,7 @@ The next step is to create an isolated virtual environment. We'll name it "psych
 ```
 
 And that's it! You will need some additional python modules installed that the base Anaconda python distribution does not include, but FCond will take care of that at startup. All of these will be installed to your "psychopy" virtualenv. Next, let's download the contents of the FCond repository.
+
+## What if I don't want Anaconda?
+
+You can run the CONDExp.py script through the PsychoPy standalone application, if you choose. That said, you will need to ensure that you have all dependencies installed to a path accessable to PsychoPy. We recommend installing the dependent packages through your terminal, referencing the installation path(s) by typing `echo $PATH`, and then pasting those paths to PsychoPy under PsychoPy>Preferences>General>Paths. Note that all paths need to be in list format. If you follow these steps correctly, PsychoPy should be able to import all required packages and run FCond in the standalone application.
