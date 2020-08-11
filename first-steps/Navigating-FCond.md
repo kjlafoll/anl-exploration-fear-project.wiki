@@ -35,7 +35,7 @@ Resources_CONDExp is where files that are essential to FCond's functioning, such
   3. US_PRESENT_IMAGES
   4. CUSTOM_RUNLISTS
 
-Many fear conditioning experiments that rely on images for eliciting fear conditioned responses use images that are outside the public domain, such as the International Affective Pictures System (IAPS). To ensure that these images are protected, and to enable flexibility on FCond's part, you are responsible for curating stimuli. Images should be saved in their respective folders. Most image formats are acceptable (i.e. png, jpeg) and you can include any number of images. FCond samples images from these folders and checks to ensure that images are sampled proportionally. 
+Many fear conditioning experiments that rely on images for eliciting fear conditioned responses use images that are outside the public domain, such as the [International Affective Pictures System (IAPS)](https://en.wikipedia.org/wiki/International_Affective_Picture_System). To ensure that these images are protected, and to enable flexibility on FCond's part, you are responsible for curating stimuli. Images should be saved in their respective folders. Most image formats are acceptable (i.e. png, jpeg) and you can include any number of images. FCond samples images from these folders and checks to ensure that images are sampled proportionally. 
 
 While you may include any number of images in these folders, only two will be loaded from the CS_IMAGES folder, one for the CS+ and another for the CS-. Please name these files `CS_POS.png` and `CS_NEG.png`. Alternatively, you can change the strings of the expected files in the CONDExp.py script, lines 82-83. By default, they are:
 
@@ -52,4 +52,4 @@ Lastly, CUSTOM_RUNLISTS is populated by default with a template custom runlist c
 
 Scripts houses the python scripts that are integral to the core functioning of FCond. CONDExp.py includes all the functions for installing essential python modules, drawing psychopy objects, monitoring and recording keypresses, saving data, and iterating through trials.
 
-OK, now that you're familiar with the folder structure, and have curated images for the stimuli, it's time to start FCond.
+OK, now that you're familiar with the folder structure, and have curated images for the stimuli, it's time to [start FCond](https://github.com/kjlafoll/anl-exploration-fear-project/Running-FCond).

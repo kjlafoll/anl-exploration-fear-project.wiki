@@ -1,6 +1,6 @@
-After running FCond, you will be presented with a simple GUI:
+After [running FCond](https://github.com/kjlafoll/anl-exploration-fear-project/Running-FCond), you will be presented with a simple GUI:
 
-First, input your desired participant ID. Second, choose between a 'Preset' design, or a 'Custom' design. FCond comes with a variety of preset procedural options and can use these presets to pseudorandomly generate an experimental runlist. Alternatively, you can load in a custom runlist for greater oversight. Here, we'll discuss the available preset options. A second GUI will appear after confirming your participant ID and 'Preset' design. The listed options include:
+First, input your desired participant ID. Second, choose between a 'Preset' design, or a 'Custom' design. FCond comes with a variety of preset procedural options and can use these presets to pseudorandomly generate an experimental runlist. Alternatively, you can load in a [custom runlist](https://github.com/kjlafoll/anl-exploration-fear-project/Custom-Designs) for greater oversight. Here, we'll discuss the available preset options. A second GUI will appear after confirming your participant ID and 'Preset' design. The listed options include:
 
 ## Schedule
 
@@ -10,7 +10,7 @@ The last two options employ a combination of the continuous and partial schedule
 
 ## Trials
 
-The Trials preset refers to the total number of conditioning trials. Options include 10, 20, and 40. Of those trials, half will be CS+ and half will be CS-. When building a preset run, CS+ and CS- trials are generated in a pseudorandom order, such that no more than two trials of the same CS+/CS- type can be presented sequentially. Furthermore, the first trial will always be CS- to avoid any potential 'bleed-over' effect that an initial reinforced CS+ could have on learning CS-. Lastly, for runs containing partial reinforcement, the first and last CS+ presented are always reinforced, to prevent latent inhibition and early extinction. These ordering specifications are default and hardcoded to encourage a prolonged conditioned response. Of course, custom designs can avoid this rigidity, and future releases of FCond may allow preset designs with greater flexibility in stimulus ordering.
+The Trials preset refers to the total number of conditioning trials. Options include 10, 20, and 40. Of those trials, half will be CS+ and half will be CS-. When building a preset run, CS+ and CS- trials are generated in a pseudorandom order, such that no more than two trials of the same CS+/CS- type can be presented sequentially. Furthermore, the first trial will always be CS- to avoid any potential 'bleed-over' effect that an initial reinforced CS+ could have on learning CS-. Lastly, for runs containing partial reinforcement, the first and last CS+ presented are always reinforced, to prevent latent inhibition and early extinction. These ordering specifications are default and hardcoded to encourage a prolonged conditioned response. Of course, [custom designs](https://github.com/kjlafoll/anl-exploration-fear-project/Custom-Designs) can avoid this rigidity, and future releases of FCond may allow preset designs with greater flexibility in stimulus ordering.
 
 ## Design
 
